@@ -1,0 +1,7 @@
+# Vercel runs Python 3.12 and takes at most 225 MB directly. It installs the rest when the site starts, but only from
+# manylinux2014 builds, which newer numpy and scipy no longer publish.
+numpy>=1.26,<2.3 ; python_version == "3.12"
+numpy>=1.26 ; python_version != "3.12"
+scipy>=1.11,<1.16 ; python_version == "3.12"
+scipy>=1.11 ; python_version != "3.12"
+opencv-python-headless>=4.9

@@ -1,0 +1,10 @@
+venv
+saree_data
+__pycache__
+.pytest_cache
+test_*.py
+screenshot.png
+start.bat
+start.sh
+Dockerfile
+*.zip

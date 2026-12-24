@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "python",
+  "fluid": true,
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{**/*.zip,test_*.py,screenshot.png,start.bat,start.sh,Dockerfile,**/README.md,saree_data/**,venv/**}"
+    }
+  }
+}
