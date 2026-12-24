@@ -1,0 +1,2 @@
+[tool.vercel]
+entrypoint = "saree_preview.server:app"
